@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abaixo-assinado | Tabernáculo da Fé</title>
+  <meta name="description" content="Página de assinaturas de apoio à Igreja Tabernáculo da Fé, Goiânia-GO.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="estilo.css">
+  <!-- Tradução automática para o idioma do aparelho -->
+  <script src="idioma.js"></script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=iniciarTradutor" async></script>
+  <script src="formulario.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <a href="/" class="marca"><img src="logo.png" alt="Tabernáculo da Fé, Goiânia-GO"></a>
+    <select id="idioma" class="idioma notranslate" translate="no" aria-label="Idioma / Language">
+      <option value="pt">Português</option>
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="de">Deutsch</option>
+      <option value="it">Italiano</option>
+    </select>
+  </header>
+
+  <section class="faixa">
+    <h1>Abaixo-assinado em apoio à nossa igreja</h1>
+    <p>É rápido: preencha 5 campos e toque no botão.</p>
+  </section>
+
+  <main class="conteudo">
+    <!-- Aparece sozinho quando existir o arquivo publico/documento.pdf -->
+    <a id="documento-link" class="documento" href="documento.pdf" target="_blank" rel="noopener" hidden>
+      <strong>Quer entender o que está acontecendo?</strong>
+      <span>Toque aqui para ler o documento</span>
+    </a>
+
+    <form id="formulario" class="cartao" novalidate>
+      <div class="declaracao"><p>Declaro meu apoio à igreja:</p><p class="notranslate" translate="no">Tabernáculo da Fé, Goiânia - GO, Brasil</p></div>
+
+      <div class="campo">
+        <label for="nome">Nome completo</label>
+        <input id="nome" name="nome" autocomplete="name" autocapitalize="words" maxlength="120" aria-describedby="erro-nome">
+        <p class="erro" id="erro-nome" hidden>Escreva seu nome e sobrenome.</p>
+      </div>
+
+      <div class="campo">
+        <label for="pais">País</label>
+        <select id="pais" name="pais" class="notranslate" translate="no" autocomplete="country" aria-describedby="erro-pais"></select>
+        <p class="erro" id="erro-pais" hidden>Escolha seu país.</p>
+      </div>
+
+      <div class="campo">
+        <label for="estado" id="rotulo-uf">Estado</label>
+        <label for="estado-livre" id="rotulo-regiao" hidden>Estado, província ou região</label>
+        <select id="estado" name="estado" class="notranslate" translate="no" autocomplete="address-level1" aria-describedby="erro-estado">
+          <option value="">—</option>
+          <option value="AC">Acre</option>
+          <option value="AL">Alagoas</option>
+          <option value="AP">Amapá</option>
+          <option value="AM">Amazonas</option>
+          <option value="BA">Bahia</option>
+          <option value="CE">Ceará</option>
+          <option value="DF">Distrito Federal</option>
+          <option value="ES">Espírito Santo</option>
+          <option value="GO">Goiás</option>
+          <option value="MA">Maranhão</option>
+          <option value="MT">Mato Grosso</option>
+          <option value="MS">Mato Grosso do Sul</option>
+          <option value="MG">Minas Gerais</option>
+          <option value="PA">Pará</option>
+          <option value="PB">Paraíba</option>
+          <option value="PR">Paraná</option>
+          <option value="PE">Pernambuco</option>
+          <option value="PI">Piauí</option>
+          <option value="RJ">Rio de Janeiro</option>
+          <option value="RN">Rio Grande do Norte</option>
+          <option value="RS">Rio Grande do Sul</option>
+          <option value="RO">Rondônia</option>
+          <option value="RR">Roraima</option>
+          <option value="SC">Santa Catarina</option>
+          <option value="SP">São Paulo</option>
+          <option value="SE">Sergipe</option>
+          <option value="TO">Tocantins</option>
+        </select>
+        <input id="estado-livre" name="estado-livre" autocomplete="address-level1" autocapitalize="words" maxlength="60" aria-describedby="erro-estado" hidden>
+        <p class="erro" id="erro-estado" hidden>Informe seu estado ou região.</p>
+      </div>
+
+      <div class="campo">
+        <label for="cidade">Cidade</label>
+        <input id="cidade" name="cidade" autocomplete="address-level2" autocapitalize="words" maxlength="100" aria-describedby="erro-cidade">
+        <p class="erro" id="erro-cidade" hidden>Escreva o nome da sua cidade.</p>
+      </div>
+
+      <div class="campo">
+        <label for="documento" id="rotulo-cpf">CPF</label>
+        <label for="documento" id="rotulo-doc" hidden>Número do seu documento de identidade</label>
+        <input id="documento" name="documento" autocomplete="off" aria-describedby="ajuda-documento erro-documento">
+        <p class="ajuda" id="ajuda-documento">Na lista pública aparece só uma parte, assim: <span class="notranslate" translate="no">***.123.***-**</span></p>
+        <p class="erro" id="erro-documento" hidden>Confira o número. Parece que falta algo ou há um número errado.</p>
+      </div>
+
+      <div class="campo">
+        <label class="aceite" for="aceite">
+          <input type="checkbox" id="aceite" name="aceite" aria-describedby="erro-aceite">
+          <span>Concordo que a igreja guarde meus dados para este abaixo-assinado e mostre meu nome, parte do documento, cidade, estado e país na lista pública.</span>
+        </label>
+        <p class="erro" id="erro-aceite" hidden>Toque no quadradinho para concordar.</p>
+      </div>
+
+      <div id="aviso-repetida" class="aviso" role="alert" hidden>
+        <strong>Você já assinou. Obrigado!</strong>
+        <span>Cada pessoa assina uma única vez.</span>
+      </div>
+      <div id="aviso-falha" class="aviso falha" role="alert" hidden>
+        <strong>Não conseguimos enviar.</strong>
+        <span>Verifique sua internet e toque no botão de novo.</span>
+      </div>
+
+      <button type="submit" id="botao" class="botao">Assinar o abaixo-assinado</button>
+    </form>
+
+    <a class="link-lista" href="assinaturas.html">Ver quem já assinou o abaixo-assinado</a>
+  </main>
+
+  <footer class="rodape">
+    <p class="notranslate" translate="no"><strong>Tabernáculo da Fé</strong><br>
+      Av. Castelo Branco, 6.650 - Bairro Ipiranga - Goiânia - GO<br>
+      <a href="tel:+556240139090">(62) 4013-9090</a> · <a href="https://tabernaculodafe.org.br">tabernaculodafe.org.br</a></p>
+    <p class="menor">Tradução automática por Google Tradutor.</p>
+  </footer>
+  <div id="tradutor" hidden></div>
+</body>
+</html>

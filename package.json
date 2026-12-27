@@ -1,0 +1,6 @@
+{
+  "name": "assinaturas",
+  "private": true,
+  "scripts": { "start": "node servidor.js" },
+  "engines": { "node": ">=24" }
+}

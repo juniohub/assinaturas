@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lista do abaixo-assinado | Tabernáculo da Fé</title>
+  <meta name="description" content="Página de assinaturas de apoio à Igreja Tabernáculo da Fé, Goiânia-GO.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/assinaturas/logo.png">
+  <link rel="stylesheet" href="/assinaturas/estilo.css">
+  <!-- Tradução automática para o idioma do aparelho -->
+  <script src="/assinaturas/idioma.js"></script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=iniciarTradutor" async></script>
+  <script src="/assinaturas/lista.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <a href="/assinaturas" class="marca"><img src="/assinaturas/logo.png" alt="Tabernáculo da Fé, Goiânia-GO"></a>
+    <select id="idioma" class="idioma notranslate" translate="no" aria-label="Idioma / Language">
+      <option value="pt">Português</option>
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="fr">Français</option>
+      <option value="de">Deutsch</option>
+      <option value="it">Italiano</option>
+    </select>
+  </header>
+
+  <section class="faixa">
+    <h1 id="titulo">Assinaturas de apoio</h1>
+    <h1 id="obrigado" hidden>Obrigado! Sua assinatura é a de número <span id="meu" class="notranslate" translate="no"></span></h1>
+    <p><strong id="total" class="total notranslate" translate="no">…</strong> <span id="varias">pessoas já assinaram</span><span id="uma" hidden>pessoa já assinou</span></p>
+  </section>
+
+  <main class="conteudo largo">
+    <article class="folha" aria-labelledby="timbre">
+      <header class="timbre notranslate" translate="no">
+        <img src="/assinaturas/emblema.jpg" alt="" width="207" height="158">
+        <h2 id="timbre">IGREJA EVANGÉLICA CRISTÃ</h2>
+      </header>
+      <ol id="lista" class="linhas notranslate" translate="no"></ol>
+      <footer class="pe notranslate" translate="no">
+        <p>Av. Castelo Branco, 6.650 - Bairro Ipiranga - Goiânia - GO</p>
+        <p><span>CNPJ 01091537/0001-77</span> <span>Fone: (62) 4013-9090</span></p>
+        <p class="reto"><span>tabernaculodafe.org.br</span> <span>e-mail: igreja@tabernaculodafe.org.br</span></p>
+        <p id="pagina" class="pagina">1</p>
+      </footer>
+    </article>
+    <nav id="folhas" class="folhas" aria-label="Folhas" hidden>
+      <button id="anterior" class="botao secundario" type="button">Folha anterior</button>
+      <p><span>Folha</span> <b id="atual" class="notranslate" translate="no"></b> <span>de</span> <b id="ultima" class="notranslate" translate="no"></b></p>
+      <button id="proxima" class="botao secundario" type="button">Próxima folha</button>
+    </nav>
+    <p id="vazia" class="mensagem" hidden>Ainda não há assinaturas. Seja a primeira pessoa a assinar!</p>
+    <p id="falha" class="mensagem" role="alert" hidden>Não conseguimos carregar a lista. Atualize a página.</p>
+    <a id="assinar" class="link-lista" href="/assinaturas">Assinar o abaixo-assinado</a>
+  </main>
+
+  <footer class="rodape">
+    <p class="notranslate" translate="no"><strong>Tabernáculo da Fé</strong><br>
+      Av. Castelo Branco, 6.650 - Bairro Ipiranga - Goiânia - GO<br>
+      <a href="tel:+556240139090">(62) 4013-9090</a> · <a href="https://tabernaculodafe.org.br">tabernaculodafe.org.br</a></p>
+    <p class="menor">Os nomes aparecem em letra manuscrita apenas como estilo visual. O documento aparece só em parte, para proteger quem assinou.</p>
+    <p class="menor">Tradução automática por Google Tradutor.</p>
+  </footer>
+  <div id="tradutor" hidden></div>
+</body>
+</html>
